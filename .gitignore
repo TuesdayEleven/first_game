@@ -1,0 +1,14 @@
+# Virtual env
+venv/
+env/
+
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Логи и БД
+*.log
+*.db
